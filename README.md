@@ -73,3 +73,4 @@ Plataforma web de controle financeiro pessoal com aplicação de Inteligência A
 📍 Itapetininga, São Paulo, Brasil • Aberto a oportunidades remotas como Desenvolvedor Fullstack Júnior
 
 ---
+Última atualização: dezembro de 2026.
