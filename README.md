@@ -49,17 +49,7 @@
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=KaueAlciati&theme=github-dark&hide_border=true&custom_title=Kau%C3%AA%20Alciati%27s%20Contribution%20Graph)
-
-</div>
-
----
-
-## 💬 Random Dev Quote
-
-<div align="center">
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+![Contribution Graph](https://ghchart.rshah.org/KaueAlciati)
 
 </div>
 
@@ -73,4 +63,5 @@ Plataforma web de controle financeiro pessoal com aplicação de Inteligência A
 📍 Itapetininga, São Paulo, Brasil • Aberto a oportunidades remotas como Desenvolvedor Fullstack Júnior
 
 ---
+
 Última atualização: dezembro de 2026.
